@@ -1,0 +1,81 @@
+{
+  "seed": 26092026,
+  "generatedAt": "2026-09-20T00:00:00.000Z",
+  "records": 10000,
+  "labelledEvaluationRecords": 600,
+  "sources": {
+    "customer_interviews": 1704,
+    "support_tickets": 1646,
+    "surveys_nps": 1622,
+    "crm_sales_notes": 1631,
+    "app_reviews": 1684,
+    "issues_analytics": 1713
+  },
+  "themes": [
+    {
+      "id": "onboarding_mapping",
+      "name": "Onboarding setup takes too long",
+      "records": 834
+    },
+    {
+      "id": "evidence_exports",
+      "name": "Exports lose evidence context",
+      "records": 834
+    },
+    {
+      "id": "duplicate_feedback",
+      "name": "Duplicate feedback inflates priority",
+      "records": 834
+    },
+    {
+      "id": "version_review",
+      "name": "Review handoffs are difficult to audit",
+      "records": 834
+    },
+    {
+      "id": "search_filters",
+      "name": "Finding relevant evidence is slow",
+      "records": 833
+    },
+    {
+      "id": "performance_latency",
+      "name": "Large analysis runs feel unpredictable",
+      "records": 833
+    },
+    {
+      "id": "role_permissions",
+      "name": "Permissions are too broad",
+      "records": 833
+    },
+    {
+      "id": "integration_reliability",
+      "name": "Source sync failures are hard to recover",
+      "records": 833
+    },
+    {
+      "id": "citation_quality",
+      "name": "Generated claims need stronger citations",
+      "records": 833
+    },
+    {
+      "id": "rice_scoring",
+      "name": "RICE assumptions are inconsistent",
+      "records": 833
+    },
+    {
+      "id": "multilingual",
+      "name": "Non-English feedback is underrepresented",
+      "records": 833
+    },
+    {
+      "id": "notification_overload",
+      "name": "Review notifications create noise",
+      "records": 833
+    }
+  ],
+  "notes": [
+    "Synthetic data only; no personal or customer information.",
+    "The main dataset includes hidden ground-truth labels for repeatable validation.",
+    "The evaluation file has train, development, and locked-test splits."
+  ]
+}
